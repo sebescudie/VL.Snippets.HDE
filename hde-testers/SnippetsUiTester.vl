@@ -21,7 +21,7 @@
               <Choice Kind="ProcessAppFlag" Name="Renderer" />
             </p:NodeReference>
             <Pin Id="TA343UBI7JWOZz3i23pveI" Name="Node Context" Kind="InputPin" IsHidden="true" />
-            <Pin Id="RrC3BG8g0oLQPTWpAIcqnS" Name="Bounds" Kind="InputPin" DefaultValue="1773, 295, 392, 841" IsHidden="true" />
+            <Pin Id="RrC3BG8g0oLQPTWpAIcqnS" Name="Bounds" Kind="InputPin" DefaultValue="1955, 283, 392, 841" IsHidden="true" />
             <Pin Id="Le0ewKwP5hfMb6zq5T9hIy" Name="Save Bounds" Kind="InputPin" IsHidden="true" />
             <Pin Id="LKXGjiZKIWPMZdm2BzTBtR" Name="Bound to Document" Kind="InputPin" IsHidden="true" />
             <Pin Id="KjIJoI6dgGiQAMQAR1VbhN" Name="Dialog If Document Changed" Kind="InputPin" IsHidden="true" />
@@ -75,7 +75,6 @@
                       <Choice Kind="ProcessAppFlag" Name="SnippetsUi" />
                     </p:NodeReference>
                     <Pin Id="SmA4BexcvLuOCXGJ62IhAp" Name="Node Context" Kind="InputPin" IsHidden="true" />
-                    <Pin Id="TqsZOSMcP3UQUeu5hsR5jj" Name="Context" Kind="InputPin" />
                     <Pin Id="Ecrw3yKb0NGOmDVoaWVTBi" Name="Snippets" Kind="InputPin" />
                   </Node>
                 </Patch>
@@ -361,4 +360,5 @@
   <NugetDependency Id="NE93IDLCtcSN2MLAODfeTc" Location="VL.Flex.ImGui" Version="0.5.3" />
   <NugetDependency Id="KAcyB2w94wyL9DaiL0lpgu" Location="VL.Flex" Version="0.5.3" />
   <NugetDependency Id="CnCGjQ7T3KnOmjgiS1Xlmi" Location="VL.Qt" Version="0.9.8" />
+  <DocumentDependency Id="UvfYqkyQ8LJPapt3ybus36" Location="../VL.Snippets.HDE.vl" />
 </Document>
