@@ -1,7 +1,15 @@
 # VL.Snippets.HDE
 
-_A snippets manager for vvvv gamma_
+_A snippets manager extension for vvvv gamma_
 
 <p align="center">
 <img src="deployment/ban.png" title="" alt="Icon with dramatic shadow" width="256">
 </p>
+
+## Installation and usage
+
+### Installation
+Open the settings (Quad menu/Settings, or <kbd>CTRL</kbd> + <kbd>F1</kbd>), click the _Extensions_, search for "VL.Snippets.HDE" and click _Add_.
+
+### Usage
+Open the editor extension by pressing <kbd>ALT</kbd> + <kbd>S</kbd>, copy one or more nodes from your patch using <kbd>CTRL</kbd> + <kbd>C</kbd>, focus the extension and paste your nodes: your snippet now shows up in the manager. Drag it onto the patch to recreate its content.

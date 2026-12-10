@@ -25,7 +25,10 @@
       "type": "string",
       "enum": [
         "Clean",
-        "Pack"
+        "Pack",
+        "Push",
+        "Release",
+        "Tag"
       ]
     },
     "Verbosity": {
@@ -105,7 +108,19 @@
     }
   },
   "allOf": [
-    {},
+    {
+      "properties": {
+        "NugetApiKey": {
+          "type": "string",
+          "description": "NuGet API key",
+          "default": "Secrets must be entered via 'fallout :secrets [profile]'"
+        },
+        "Source": {
+          "type": "string",
+          "description": "NuGet feed URL"
+        }
+      }
+    },
     {
       "$ref": "#/definitions/FalloutBuild"
     }
