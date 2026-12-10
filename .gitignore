@@ -1,0 +1,6 @@
+.fallout/temp/
+
+build/bin/
+build/obj/
+
+artifacts/
