@@ -4,3 +4,5 @@ build/bin/
 build/obj/
 
 artifacts/
+
+.idea/
