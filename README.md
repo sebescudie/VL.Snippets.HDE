@@ -1,5 +1,7 @@
 # VL.Snippets.HDE
 
+[![Nuget](https://img.shields.io/nuget/v/VL.Snippets.HDE?style=flat-square)](https://www.nuget.org/packages/VL.Snippets.HDE)
+
 _A snippets manager extension for vvvv gamma_
 
 <p align="center">
