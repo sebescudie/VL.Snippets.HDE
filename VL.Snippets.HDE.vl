@@ -2133,16 +2133,6 @@
                 </ProcessDefinition>
                 <Link Id="SRaP40pF7tNOTm6dkV0RHu" Ids="QEdYUeKswxwOn0N8FBroiX,NGtiPFrKvU7Pugv10b28f5" IsHidden="true" />
                 <Link Id="SNlWWgZG3GeLrNKEpaiJCZ" Ids="LSmdlvdsyyYMXzGiCqHBSO,GtGL6wrlZNuN7Vh3xxb6hj" IsHidden="true" />
-                <Slot Id="Uu8GsrxWbw2NEA1QqapfY6" Name="Is Edit Mode">
-                  <p:TypeAnnotation p:Type="TypeReference">
-                    <Choice Kind="TypeFlag" Name="Reference" />
-                    <p:TypeArguments>
-                      <TypeReference>
-                        <Choice Kind="TypeFlag" Name="Boolean" />
-                      </TypeReference>
-                    </p:TypeArguments>
-                  </p:TypeAnnotation>
-                </Slot>
                 <Link Id="P8pTB6IbOtCMsYsg2JiZEi" Ids="LUZgjCzrDotLAnL1T50Zc9,CjKJV0ny62zO4EpN94NVbk" IsHidden="true" />
                 <Link Id="TCiffcp4oQxMINkLiC3Y89" Ids="CjKJV0ny62zO4EpN94NVbk,AYeVXEAWZDhPK10oBH13sr" />
                 <Link Id="Hz7ajPBcKxvNJshKcUgxFu" Ids="NGtiPFrKvU7Pugv10b28f5,QQSTcdUeorUMWgMxPHc19l" />
