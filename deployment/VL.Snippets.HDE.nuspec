@@ -18,6 +18,9 @@
     <license type="expression">MIT</license>
     <icon>icon\icon.png</icon>
     <readme>docs\README.md</readme>
+    <dependencies>
+      <dependency id="VL.Serialization.MessagePack" version="2026.8.0" />
+    </dependencies>
   </metadata>
   <files>
     <file src="..\*.vl" target="" exclude="" />
