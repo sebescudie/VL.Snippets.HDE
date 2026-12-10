@@ -6,3 +6,4 @@ build/obj/
 artifacts/
 
 .idea/
+/.fallout/parameters.local.json
