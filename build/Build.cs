@@ -1,37 +1,49 @@
 using System;
+using System.IO;
+using Serilog;
 using System.Linq;
+using System.Net;
 using Fallout.Common;
 using Fallout.Common.CI;
 using Fallout.Common.Execution;
 using Fallout.Common.IO;
 using Fallout.Solutions;
 using Fallout.Common.Tooling;
+using Fallout.Common.Tools.NuGet;
 using Fallout.Common.Utilities.Collections;
 using static Fallout.Common.EnvironmentInfo;
 using static Fallout.Common.IO.PathConstruction;
 
 class Build : FalloutBuild
 {
-    public static int Main () => Execute<Build>(x => x.Compile);
+    public static int Main () => Execute<Build>(x => x.Clean);
 
-    [Parameter("Configuration to build - Default is 'Debug' (local) or 'Release' (server)")]
-    readonly Configuration Configuration = IsLocalBuild ? Configuration.Debug : Configuration.Release;
+    private AbsolutePath ArtifactsDirectory => RootDirectory / "artifacts";
+    private AbsolutePath VersionFile => RootDirectory / "version.txt";
 
+    private AbsolutePath DeploymentFolder => RootDirectory / "deployment";
+    private AbsolutePath NuspecFile => DeploymentFolder / "VL.Snippets.HDE.nuspec";
+    
+    string Version => File.ReadAllText(VersionFile).Trim();
+    
     Target Clean => _ => _
-        .Before(Restore)
+        .Before(Pack)
         .Executes(() =>
         {
+            Log.Information("Cleaning artifacts directory");
+            ArtifactsDirectory.CreateOrCleanDirectory();
         });
-
-    Target Restore => _ => _
+    
+    Target Pack => _ => _
+        .DependsOn(Clean)
+        .Requires(() => File.Exists(VersionFile))
         .Executes(() =>
         {
-        });
+            Version.NotNullOrEmpty($"{VersionFile} empty or not found");
 
-    Target Compile => _ => _
-        .DependsOn(Restore)
-        .Executes(() =>
-        {
+            NuGetTasks.NuGetPack(p => p
+                .SetTargetPath(NuspecFile)
+                .SetOutputDirectory(ArtifactsDirectory)
+                .SetVersion(Version));
         });
-
 }
