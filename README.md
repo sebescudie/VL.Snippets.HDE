@@ -10,6 +10,10 @@ _A snippets manager extension for vvvv gamma_
 
 ## Installation and usage
 
+<p align="center">
+  <img src="doc/installation_and_usage.avif" alt="Installation and usage" width="800">
+</p>
+
 ### Installation
 Open the settings (Quad menu/Settings, or <kbd>CTRL</kbd> + <kbd>F1</kbd>), click the _Extensions_ tab, search for "VL.Snippets.HDE" and click _Add_.
 
